@@ -1,0 +1,76 @@
+
+@use '../styles/variables' as *;
+
+.ambitions {
+  &__intro {
+    max-width: 650px;
+    margin-bottom: 48px;
+
+    h2 {
+      margin: 16px 0;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.2;
+    }
+
+    p {
+      color: $muted;
+      line-height: 1.7;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+.ambition-card {
+  padding: 28px;
+  background: $bg-card;
+  border: 1px solid $border;
+  border-radius: 14px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    border-color: $blue;
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 22px;
+    color: $blue-light;
+    background: rgba(59, 130, 246, 0.12);
+    border-radius: 12px;
+  }
+
+  h3 {
+    margin: 0 0 12px;
+    font-size: 1.15rem;
+    color: $text;
+  }
+
+  p {
+    margin: 0;
+    color: $muted;
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+}
+
+@media (max-width: 620px) {
+  .ambitions {
+    &__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .ambition-card {
+    padding: 22px;
+  }
+}

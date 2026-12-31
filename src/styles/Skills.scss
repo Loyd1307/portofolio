@@ -1,0 +1,89 @@
+
+@use '../styles/variables' as *;
+
+.skills {
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  &__note {
+    margin-top: 22px;
+    color: $muted;
+    font-size: .82rem;
+  }
+}
+
+.skill-card {
+  padding: 26px;
+
+  border: 1px solid $border;
+  border-radius: 13px;
+  background: $card;
+
+  h3 {
+    margin: 20px 0;
+    font: 600 1.05rem 'Space Grotesk', sans-serif;
+  }
+
+  &__icon {
+    flex: 0 0 42px;
+
+    width: 42px;
+    height: 42px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 10px;
+    color: $blue-light;
+    background: rgba(59, 130, 246, .12);
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+
+    span {
+      padding: 7px 10px;
+
+      border-radius: 6px;
+      background: rgba(148, 163, 184, .1);
+      color: #cbd5e1;
+      font-size: .77rem;
+    }
+  }
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  i {
+    font-size: 28px;
+    transition: transform 0.2s ease;
+  }
+
+  &:hover i {
+    transform: translateY(-3px);
+  }
+
+  span {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 850px) {
+  .skills__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .skills__grid {
+    grid-template-columns: 1fr;
+  }
+}

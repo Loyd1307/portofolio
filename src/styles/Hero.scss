@@ -1,0 +1,290 @@
+
+@use '../styles/variables' as *;
+
+// Section principale
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+  position: relative;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 48px;
+  }
+
+  &__intro {
+    color: $muted;
+    margin: 30px 0 8px;
+  }
+
+  h1 {
+    margin: 0;
+
+    font: 700 clamp(3.5rem, 7vw, 5.7rem)/.98
+      'Space Grotesk', sans-serif;
+
+    letter-spacing: -.07em;
+
+    span {
+      color: $blue-light;
+    }
+  }
+
+  h2 {
+    font: 500 clamp(1.3rem, 2.5vw, 1.8rem)
+      'Space Grotesk', sans-serif;
+
+    margin: 20px 0;
+
+    span {
+      color: $blue-light;
+    }
+  }
+
+  &__description {
+    max-width: 540px;
+    color: $muted;
+    line-height: 1.8;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    margin-top: 38px;
+    color: $muted;
+    font-size: .82rem;
+
+    a {
+      color: $text;
+
+      &:hover {
+        color: $blue-light;
+      }
+    }
+  }
+
+  &__visual {
+    min-height: 390px;
+    display: grid;
+    place-items: center;
+    position: relative;
+  }
+
+  &__glow {
+    position: absolute;
+    width: 330px;
+    height: 330px;
+
+    background: rgba(37, 99, 235, .23);
+    filter: blur(100px);
+    border-radius: 50%;
+  }
+
+  &__scroll {
+    position: absolute;
+    bottom: -34px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: $muted;
+    font-size: .75rem;
+  }
+}
+
+// Carte de code
+.code-card {
+  z-index: 1;
+  width: min(100%, 430px);
+
+  background: #101a2d;
+  border: 1px solid #293852;
+  border-radius: 16px;
+  overflow: hidden;
+
+  box-shadow: 0 30px 90px rgba(0, 0, 0, .35);
+  transform: rotate(2deg);
+
+  &__top {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 0 17px;
+    border-bottom: 1px solid #293852;
+
+    > span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #64748b;
+
+      &:first-child {
+        background: #fb7185;
+      }
+
+      &:nth-child(2) {
+        background: #fbbf24;
+      }
+
+      &:nth-child(3) {
+        background: #34d399;
+      }
+    }
+
+    small {
+      margin-left: auto;
+      color: #94a3b8;
+    }
+  }
+
+  pre {
+    padding: 24px 28px;
+    margin: 0;
+
+    color: #dbeafe;
+    font: .9rem/1.9 'SFMono-Regular', Consolas, monospace;
+
+    overflow: auto;
+  }
+
+  &__status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 14px 20px;
+
+    color: #94a3b8;
+    font-size: .72rem;
+    border-top: 1px solid #293852;
+
+    span {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #34d399;
+      box-shadow: 0 0 12px #34d399;
+    }
+  }
+}
+
+// Couleurs du code
+.code-purple {
+  color: #c4b5fd;
+}
+
+.code-green {
+  color: #86efac;
+}
+
+.code-orange {
+  color: #fdba74;
+}
+
+// Éléments flottants
+.floating-chip {
+  position: absolute;
+  z-index: 2;
+
+  background: #1e293b;
+  border: 1px solid #3b4b65;
+  border-radius: 9px;
+
+  padding: 11px 15px;
+
+  color: #dbeafe;
+  font-size: 1.5rem;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
+
+  &--one {
+    top: 55px;
+    left: 0;
+  }
+
+  &--two {
+    bottom: 60px;
+    right: 0;
+  }
+}
+
+// Responsive
+@media (max-width: 850px) {
+  .hero {
+    padding-top: 75px;
+
+    &__grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    &__visual {
+      min-height: 330px;
+      max-width: 560px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    &__scroll {
+      display: none;
+    }
+  }
+}
+
+@media (max-width: 620px) {
+  .hero {
+    min-height: auto;
+    padding: 75px 0 55px;
+
+    h1 {
+      font-size: clamp(3.1rem, 16vw, 4.5rem);
+    }
+
+    &__actions {
+      align-items: stretch;
+      flex-direction: column;
+
+      .button {
+        width: 100%;
+      }
+    }
+
+    &__visual {
+      min-height: 285px;
+    }
+  }
+
+  .code-card pre {
+    padding: 17px;
+    font-size: .75rem;
+  }
+
+  .floating-chip {
+     &--one {
+      left: -5px;
+      top: 25px;
+    }
+
+    &--two {
+      right: -5px;
+      bottom: 25px;
+    }
+  }
+}

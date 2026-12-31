@@ -1,0 +1,114 @@
+
+@use '../styles/variables' as *;
+
+.header {
+  height: 76px;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+
+  background: rgba(11, 17, 32, .84);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(148, 163, 184, .1);
+
+  &__inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__toggle {
+    display: none;
+    color: $text;
+    border: 0;
+    background: none;
+  }
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  font: 700 1.15rem 'Space Grotesk', sans-serif;
+
+  &__icon {
+    display: grid;
+    place-items: center;
+
+    width: 34px;
+    height: 34px;
+
+    color: $blue-light;
+    background: rgba(59, 130, 246, .13);
+    border: 1px solid rgba(59, 130, 246, .25);
+    border-radius: 9px;
+  }
+
+  &__dot {
+    color: $blue-light;
+  }
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  color: $muted;
+  font-size: .88rem;
+
+  a:hover {
+    color: $text;
+  }
+
+  &__cta {
+    color: $text;
+    border: 1px solid $border;
+    border-radius: 8px;
+    padding: 10px 14px;
+
+    span {
+      color: $blue-light;
+      margin-left: 5px;
+    }
+  }
+}
+
+@media (max-width: 620px) {
+  .header {
+    height: 68px;
+
+    &__toggle {
+      display: block;
+      cursor: pointer;
+    }
+  }
+
+  .nav {
+    display: none;
+
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+
+    padding: 22px 24px 26px;
+
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+
+    background: #111827;
+    border-bottom: 1px solid $border;
+
+    &--open {
+      display: flex;
+    }
+
+    &__cta {
+      text-align: center;
+    }
+  }
+}

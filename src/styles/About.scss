@@ -1,0 +1,74 @@
+
+@use '../styles/variables' as *;
+
+.about {
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+  }
+
+  &__lead {
+    font: 500 1.45rem/1.5 'Space Grotesk', sans-serif !important;
+    color: $text !important;
+
+    strong {
+      color: $blue-light;
+      font-weight: 600;
+    }
+  }
+
+  &__points {
+    display: grid;
+    gap: 18px;
+  }
+
+  &__text p {
+    color: $muted;
+    line-height: 1.8;
+  }
+}
+
+.about-point {
+  display: flex;
+  gap: 16px;
+
+  padding: 20px;
+
+  border: 1px solid $border;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .02);
+
+  &__icon {
+    flex: 0 0 42px;
+
+    width: 42px;
+    height: 42px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 10px;
+    color: $blue-light;
+    background: rgba(59, 130, 246, .12);
+  }
+
+  h3 {
+    margin: 1px 0 7px;
+    font: 600 1.05rem 'Space Grotesk', sans-serif;
+  }
+
+  p {
+    margin: 0;
+    color: $muted;
+    font-size: .87rem;
+    line-height: 1.65;
+  }
+}
+
+@media (max-width: 850px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}

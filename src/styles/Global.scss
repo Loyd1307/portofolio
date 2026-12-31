@@ -1,0 +1,119 @@
+
+@use './variables' as *;
+@use './mixins' as *;
+
+// ==========================================
+// RESET ET BASE
+// ==========================================
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: $text;
+  background: $bg;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: $bg;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+// ==========================================
+// CONTENEUR ET SECTIONS
+// ==========================================
+
+.container {
+  width: min(1120px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.section {
+  padding: 108px 0;
+
+  &--soft {
+    background: $bg-soft;
+  }
+}
+
+// ==========================================
+// STYLES COMMUNS
+// ==========================================
+
+.eyebrow {
+  color: $blue-light;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 48px;
+  padding: 0 19px;
+
+  border-radius: 9px;
+  font-size: .9rem;
+  font-weight: 600;
+
+  transition: .2s ease;
+
+  &--primary {
+    color: white;
+    background: $blue;
+    box-shadow: 0 8px 26px rgba(59, 130, 246, .2);
+
+    &:hover {
+      background: #2563eb;
+      transform: translateY(-2px);
+    }
+  }
+
+  &--secondary {
+    border: 1px solid $border;
+    color: $text;
+    background: rgba(255, 255, 255, .025);
+
+    &:hover {
+      border-color: $blue;
+      color: $blue-light;
+    }
+  }
+}
+
+// ==========================================
+// RESPONSIVE GLOBAL
+// ==========================================
+
+@media (max-width: 620px) {
+  .container {
+    width: min(100% - 36px, 1120px);
+  }
+
+  .section {
+    padding: 76px 0;
+  }
+}

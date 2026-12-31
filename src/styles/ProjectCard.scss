@@ -1,0 +1,147 @@
+
+@use '../styles/variables' as *;
+
+.project-card {
+  background: $card;
+  border: 1px solid $border;
+  border-radius: 15px;
+  overflow: hidden;
+
+  transition: transform .25s, border-color .25s;
+
+  &:hover {
+    transform: translateY(-5px);
+    border-color: #47618a;
+  }
+
+  // Image du projet
+  &__visual {
+    min-height: 220px;
+    position: relative;
+    overflow: hidden;
+    background: #111c31;
+
+    &--02 {
+      background: #10232e;
+    }
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: 260px;
+
+    object-fit: cover;
+    object-position: top center;
+
+    transition: transform .4s ease;
+  }
+
+  &:hover &__image {
+    transform: scale(1.03);
+  }
+
+  // Numéro du projet
+  &__number {
+    position: absolute;
+    top: 17px;
+    right: 18px;
+
+    color: rgba(255, 255, 255, .65);
+    font: 600 .85rem 'Space Grotesk', sans-serif;
+  }
+
+  // Contenu
+  &__body {
+    padding: 25px;
+
+    > p {
+      margin-bottom: 18px;
+      color: $muted;
+      font-size: .87rem;
+      line-height: 1.7;
+    }
+  }
+
+  &__category {
+    color: $blue-light;
+    font-size: .75rem;
+  }
+
+  h3 {
+    margin: 8px 0 10px;
+    font: 600 1.65rem 'Space Grotesk', sans-serif;
+  }
+
+  h4 {
+    margin: 0px 0 10px;
+    font: 600 1.05rem 'Space Grotesk', sans-serif;
+  }
+
+  // Liste des réalisations
+  &__details {
+    padding-left: 18px;
+
+    color: #cbd5e1;
+    font-size: .82rem;
+    line-height: 1.9;
+
+    li::marker {
+      color: $blue-light;
+    }
+  }
+
+  // Liens
+  &__links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+
+    padding-top: 18px;
+    border-top: 1px solid $border;
+
+    font-size: .82rem;
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: $text;
+
+      &:hover {
+        color: $blue-light;
+      }
+    }
+  }
+
+  &__pending {
+    color: $muted;
+    font-size: .75rem;
+  }
+}
+
+// Technologies utilisées
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 20px 0;
+}
+
+.tag {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  padding: 7px 10px;
+  border-radius: 6px;
+  color: #bfdbfe;
+  background: rgba(59, 130, 246, .12);
+  font-size: .77rem;
+}
+
+@media (max-width: 620px) {
+  .project-card__image {
+    height: 210px;
+  }
+}
