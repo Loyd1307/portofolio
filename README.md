@@ -4,8 +4,6 @@ Bienvenue sur mon portfolio !
 
 Je suis développeur web junior, passionné par la création d'interfaces modernes, intuitives et responsives. À travers ce portfolio, je présente mon parcours, mes compétences techniques et les projets que j'ai réalisés au cours de ma formation et de mon apprentissage personnel.
 
-🔗 **Portfolio en ligne :** [Ajouter le lien de ton portfolio]
-
 ---
 
 ## 🚀 À propos
@@ -55,7 +53,7 @@ Application frontend de gestion de produits et de stocks, développée avec Reac
 - Gestion des produits et des catégories.
 - Suivi des quantités en stock.
 - Visualisation des mouvements de stock.
-- Interface moderne et responsive.
+- Interface épuré et accessible.
 
 **Technologies :** React, JavaScript, Sass, Vite.
 
@@ -78,7 +76,7 @@ Application web de location immobilière développée avec React dans le cadre d
 
 🔗 [Voir le projet](#)
 
-🔗 [Code source](#)
+🔗 [Code source](https://github.com/Loyd1307/1-booki-starter-code)
 
 ---
 
