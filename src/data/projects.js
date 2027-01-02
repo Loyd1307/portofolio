@@ -67,7 +67,7 @@ export const projects = [
   },
   {
     number: '03',
-    name: 'StockDivine',
+    name: 'Projet personnel - StockDivine',
     category: 'Application de gestion de stock',
     description:
       'Une application react permettant de consulter le stock actuel et les mouvements entrant / sortant.',
@@ -79,7 +79,7 @@ export const projects = [
     skills: [
       'Créer des composants React réutilisables',
       'Gérer la navigation entre les pages avec React Router',
-      'Manipuler les données avec des hooks et des props React',
+      'Manipuler les données à partir d\'une base de données statique',
     ],
     result: 'L\'application permet de consulter le stock et les mouvements de manière intuitive et dynamique à partir de données statiques.',
     ameliorations: [
