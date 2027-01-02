@@ -128,7 +128,7 @@ npm run dev
 N'hésitez pas à me contacter pour échanger autour d'un projet ou d'une opportunité professionnelle.
 
 - **GitHub :** [Loyd1307](https://github.com/Loyd1307)
-- **Email :** [jason.ruotolo@orange.fr]
+- **Email :** [Adresse professionnel en cours de creation]
 
 ---
 
