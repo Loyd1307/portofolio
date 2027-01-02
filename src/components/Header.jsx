@@ -18,9 +18,9 @@ export default function Header() {
   return (
     <header className="header">
       <div className="container header__inner">
-        <a className="brand" href="#home" aria-label="Retour à l'accueil">
+        <a className="brand" href="#home" aria-label="Mon portfolio - Accueil">
           <span className="brand__icon"><Code2 size={19} /></span>
-          <span>portfolio<span className="brand__dot">.</span></span>
+          <span>Mon portfolio<span className="brand__dot">.</span></span>
         </a>
 
         <button

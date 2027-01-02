@@ -30,7 +30,7 @@ body {
 }
 
 a {
-  color: inherit;
+  color: white;
   text-decoration: none;
 }
 
@@ -82,12 +82,13 @@ button {
   transition: .2s ease;
 
   &--primary {
-    color: white;
+    color: #29364b;
     background: $blue;
     box-shadow: 0 8px 26px rgba(59, 130, 246, .2);
 
     &:hover {
       background: #2563eb;
+      color: #ffffff;
       transform: translateY(-2px);
     }
   }
