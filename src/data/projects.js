@@ -30,7 +30,7 @@ export const projects = [
     ],
     image: 'src/graphs/booki.png',
     github: 'https://github.com/Loyd1307/1-booki-starter-code',
-    demo: '',
+    demo: 'https://loyd1307.github.io/1-booki-starter-code/',
   },
   {
     number: '02',
