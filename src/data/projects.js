@@ -34,6 +34,39 @@ export const projects = [
   },
   {
     number: '02',
+    name: 'Kasa',
+    category: 'Application de location immobilière',
+    description:
+      'Une application react permettant de voir des annonces de location immobilière.',
+    objectives: [
+      'Créer des pages à partir de composants React',
+      'Afficher les annonces de location et leurs détails',
+      'Rendre l\'application responsive pour différents appareils',
+    ],
+    skills: [
+      'Créer des composants React réutilisables',
+      'Gérer la navigation entre les pages avec React Router',
+      'Manipuler les données avec des hooks et des props React',
+    ],
+    result: 'L\'application permet de consulter les annonces de location et leurs détails de manière intuitive et dynamique à partir de données statiques.',
+    ameliorations: [
+      'Créer une base de données relationnelle pour stocker les informations des annonces',
+      'Intégrer les actions CRUD pour gérer les annonces en situation réelles',
+      'Ajouter un système d\'authentification pour les utilisateurs et les propriétaires d\'annonces',
+      'Rendre l\'application responsive pour différents appareils',
+    ],
+    technologies: [
+      { name: 'REACT', icon: 'devicon-react-plain colored' },
+      { name: 'SASS', icon: 'devicon-sass-plain colored' },
+      { name: 'REACT-ROUTER', icon: 'devicon-reactrouter-plain colored' },
+      { name: 'JAVASCRIPT', icon: 'devicon-javascript-plain colored' }
+    ],
+    image: 'src/graphs/kasa.png',
+    github: 'https://github.com/Loyd1307/4-kasa',
+    demo: 'https://loyd1307.github.io/4-kasa/#/home',
+  },
+  {
+    number: '03',
     name: 'StockDivine',
     category: 'Application de gestion de stock',
     description:
@@ -52,8 +85,7 @@ export const projects = [
     ameliorations: [
       'Créer une base de données relationnelle pour stocker les informations de stock et les mouvements',
       'Intégrer les actions CRUD pour gérer les articles de stock et les mouvements en situation réelles',
-      'Ajouter des avis et évaluations pour chaque article de stock',
-      'Rendre l\'application responsive pour différents appareils',
+      'Ajouter un système d\'authentification pour les utilisateurs et les propriétaires de stock',
     ],
     technologies: [
       { name: 'REACT', icon: 'devicon-react-plain colored' },
