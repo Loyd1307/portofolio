@@ -16,7 +16,7 @@ export default function Contact() {
           <a className="button button--primary" href="mailto:Jason.RUOTOLO@example.com">M'envoyer un e-mail <ArrowUpRight size={18} /></a>
         </div>
         <div className="contact__links">
-          <a href="mailto:Jason.RUOTOLO@example.com"><Mail size={18} /> Jason.RUOTOLO@example.com</a>
+          <a href="mailto:"><Mail size={18} /> Adresse professionnel en cours de creation</a>
           <a href="https://github.com/Loyd1307" target="_blank" rel="noreferrer"><Github size={18} /> GitHub</a>
         </div>
       </div>
