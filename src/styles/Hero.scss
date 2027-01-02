@@ -228,28 +228,6 @@
 // Responsive
 @media (max-width: 850px) {
   .hero {
-    padding-top: 75px;
-
-    &__grid {
-      grid-template-columns: 1fr;
-      gap: 20px;
-    }
-
-    &__visual {
-      min-height: 330px;
-      max-width: 560px;
-      width: 100%;
-      margin: 0 auto;
-    }
-
-    &__scroll {
-      display: none;
-    }
-  }
-}
-
-@media (max-width: 620px) {
-  .hero {
     min-height: auto;
     padding: 75px 0 55px;
 
@@ -268,6 +246,21 @@
 
     &__visual {
       min-height: 285px;
+    }
+
+    &__grid {
+      grid-template-columns: 1fr;
+    }
+
+    &__visual {
+      min-height: 330px;
+      width: 100%;
+      max-width: none;
+      margin: 0;
+    }
+
+    &__scroll {
+      display: none;
     }
   }
 

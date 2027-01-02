@@ -14,19 +14,29 @@
   text-rendering: optimizeLegibility;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
+  width: 100%;
 }
 
 body {
   margin: 0;
   min-width: 320px;
+  width: 100%;
+  min-height: 100vh;
   background: $bg;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
 }
 
 a {
@@ -43,11 +53,13 @@ button {
 // ==========================================
 
 .container {
-  width: min(1120px, calc(100% - 48px));
+  width: calc(100% - 48px);
+  max-width: 1120px;
   margin-inline: auto;
 }
 
 .section {
+  width: 100%;
   padding: 108px 0;
 
   &--soft {
@@ -109,9 +121,15 @@ button {
 // RESPONSIVE GLOBAL
 // ==========================================
 
+@media (min-width: 620px) and (max-width: 790px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+}
+
 @media (max-width: 620px) {
   .container {
-    width: min(100% - 36px, 1120px);
+    width: calc(100% - 36px);
   }
 
   .section {
