@@ -23,7 +23,8 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
-  width: 100%;
+  min-width: 100%;
+  box-sizing: border-box;
 }
 
 body {
@@ -36,7 +37,10 @@ body {
 
 #root {
   width: 100%;
+  max-width: none;
   min-height: 100vh;
+  margin: 0;
+  padding: 0;
 }
 
 a {
@@ -121,13 +125,7 @@ button {
 // RESPONSIVE GLOBAL
 // ==========================================
 
-@media (min-width: 620px) and (max-width: 790px) {
-  .container {
-    width: calc(100% - 32px);
-  }
-}
-
-@media (max-width: 620px) {
+@media (max-width: 920px) {
   .container {
     width: calc(100% - 36px);
   }
