@@ -1,3 +1,7 @@
+import kasaImage from "../graphs/kasa.png";
+import bookiImage from "../graphs/booki.png";
+import stockdivineImage from "../graphs/stockdivine.png";
+
 export const projects = [
   {
     number: '01',
@@ -28,7 +32,7 @@ export const projects = [
       { name: 'Git / GitHub', icon: 'devicon-git-plain colored' },
       { name: 'W3C Validator', icon: 'devicon-w3c-plain colored' }
     ],
-    image: 'src/graphs/booki.png',
+    image: bookiImage,
     github: 'https://github.com/Loyd1307/1-booki-starter-code',
     demo: 'https://loyd1307.github.io/1-booki-starter-code/',
   },
@@ -61,7 +65,7 @@ export const projects = [
       { name: 'REACT-ROUTER', icon: 'devicon-reactrouter-plain colored' },
       { name: 'JAVASCRIPT', icon: 'devicon-javascript-plain colored' }
     ],
-    image: 'src/graphs/kasa.png',
+    image: kasaImage,
     github: 'https://github.com/Loyd1307/4-kasa',
     demo: 'https://loyd1307.github.io/4-kasa/#/home',
   },
@@ -93,7 +97,7 @@ export const projects = [
       { name: 'REACT-ROUTER', icon: 'devicon-reactrouter-plain colored' },
       { name: 'JAVASCRIPT', icon: 'devicon-javascript-plain colored' }
     ],
-    image: 'src/graphs/stockdivine.png',
+    image: stockdivineImage,
     github: 'https://github.com/Loyd1307/6-stockdivine',
     demo: 'https://loyd1307.github.io/6-StockDivine/dashboard',
   }
