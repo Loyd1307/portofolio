@@ -2,7 +2,7 @@ export const projects = [
   {
     number: '01',
     name: 'Booki',
-    category: 'Application de recherche d\'hébergement',
+    category: 'Application d\'agence de voyage',
     description:
       'Une application Html / CSS permettant de consulter des logements, les plus populaires et les différentes activités à proximité.',
     objectives: [
